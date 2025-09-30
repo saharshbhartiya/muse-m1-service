@@ -1,0 +1,2 @@
+chord_model.json filter=lfs diff=lfs merge=lfs -text
+chordonomicon.csv filter=lfs diff=lfs merge=lfs -text
